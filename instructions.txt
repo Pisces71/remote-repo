@@ -1,0 +1,7 @@
+We are going to perform the following tasks
+Step1: Clone a remote repo
+Step2: Update the cloned repo
+step3: Show the status & logs
+step4: Find the differences in workflow
+step5: Push to remote
+
