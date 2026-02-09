@@ -1,0 +1,2 @@
+We are going to perform the following tasks
+Step1: Clone a remote repo
